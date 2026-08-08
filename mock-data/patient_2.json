@@ -1,0 +1,11 @@
+{
+  "age": 62,
+  "condition": "breast cancer",
+  "stage": "II",
+  "biomarker": "HER2 positive",
+  "ecog": 1,
+  "previous_treatments": [
+    "Drug A",
+    "Drug B"
+  ]
+}

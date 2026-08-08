@@ -1,0 +1,8 @@
+{
+  "age": 48,
+  "condition": "breast cancer",
+  "stage": "IV",
+  "biomarker": null,
+  "ecog": null,
+  "previous_treatments": []
+}

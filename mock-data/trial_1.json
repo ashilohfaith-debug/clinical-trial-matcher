@@ -1,0 +1,5 @@
+{
+  "trial_id": "NCT123456",
+  "title": "Phase III Trial of Targeted Therapy in Metastatic HER2-Positive Breast Cancer",
+  "eligibility_text": "Inclusion Criteria:\n1. Patient must be aged >= 18 years.\n2. Histologically confirmed diagnosis of breast cancer.\n3. Stage IV metastatic disease.\n4. Documented HER2 positive biomarker status.\n5. ECOG performance status <= 1.\n6. Prior treatment with Drug A is required.\n\nExclusion Criteria:\n1. Prior therapy with Drug B.\n2. ECOG performance status > 2."
+}

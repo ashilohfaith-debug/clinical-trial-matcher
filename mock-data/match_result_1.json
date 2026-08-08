@@ -1,0 +1,38 @@
+{
+  "trial_id": "NCT123456",
+  "score": 100,
+  "status": "potential_match",
+  "disclaimer": "This match score and analysis is intended for informational and clinical decision support only. Final eligibility determination requires formal evaluation by a qualified clinician.",
+  "criteria": [
+    {
+      "name": "Age",
+      "status": "match",
+      "patient_value": "54",
+      "required": ">=18"
+    },
+    {
+      "name": "Diagnosis",
+      "status": "match",
+      "patient_value": "breast cancer",
+      "required": "breast cancer"
+    },
+    {
+      "name": "Disease Stage",
+      "status": "match",
+      "patient_value": "IV",
+      "required": "==IV"
+    },
+    {
+      "name": "Biomarker Status",
+      "status": "match",
+      "patient_value": "HER2 positive",
+      "required": "HER2 positive"
+    },
+    {
+      "name": "ECOG Performance Status",
+      "status": "match",
+      "patient_value": "1",
+      "required": "<=1"
+    }
+  ]
+}
