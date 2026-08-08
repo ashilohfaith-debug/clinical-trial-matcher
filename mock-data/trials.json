@@ -1,0 +1,42 @@
+[
+  {
+    "id": "NCT04280705",
+    "title": "A Study of Tirzepatide (LY3298176) in Participants With Type 2 Diabetes Mellitus",
+    "status": "RECRUITING",
+    "condition": "Type 2 Diabetes Mellitus",
+    "location": "Indianapolis, Indiana, United States",
+    "eligibility": "Inclusion Criteria:\n  - Adults aged 18 years or older at the time of screening\n  - Diagnosed with Type 2 Diabetes Mellitus for at least 6 months prior to screening\n  - HbA1c between 7.0% and 10.5% at screening\n  - Body mass index (BMI) ≥ 23 kg/m²\n\nExclusion Criteria:\n  - Type 1 Diabetes Mellitus or any other form of diabetes\n  - Use of insulin therapy within 3 months prior to screening\n  - Estimated glomerular filtration rate (eGFR) < 45 mL/min/1.73 m² at screening\n  - History of pancreatitis or pancreatic cancer\n  - Pregnant or breastfeeding"
+  },
+  {
+    "id": "NCT05416736",
+    "title": "Pembrolizumab Plus Chemotherapy in Non-Small Cell Lung Cancer (KEYNOTE-789)",
+    "status": "RECRUITING",
+    "condition": "Non-Small Cell Lung Cancer",
+    "location": "Houston, Texas, United States",
+    "eligibility": "Inclusion Criteria:\n  - Histologically or cytologically confirmed non-small cell lung cancer (NSCLC)\n  - Stage IIIB or IV disease not amenable to curative surgery or radiation\n  - ECOG Performance Status of 0 or 1\n  - Measurable disease per RECIST v1.1\n  - No prior systemic therapy for metastatic NSCLC\n\nExclusion Criteria:\n  - Active autoimmune disease requiring systemic treatment within the past 2 years\n  - Active or prior documented inflammatory bowel disease\n  - Prior treatment with anti-PD-1, anti-PD-L1, or anti-PD-L2 agents\n  - Interstitial lung disease or active, non-infectious pneumonitis"
+  },
+  {
+    "id": "NCT05116475",
+    "title": "Lecanemab for Early Alzheimer's Disease (CLARITY AD Extension)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "condition": "Alzheimer's Disease",
+    "location": "Boston, Massachusetts, United States",
+    "eligibility": "Inclusion Criteria:\n  - Diagnosis of early Alzheimer's disease (mild cognitive impairment or mild dementia stage)\n  - Amyloid pathology confirmed by PET scan or CSF biomarkers\n  - Clinical Dementia Rating (CDR) Global Score of 0.5 or 1.0\n  - Age 50–90 years at the time of consent\n  - Ability to undergo MRI examinations\n\nExclusion Criteria:\n  - Any neurological condition other than Alzheimer's disease that may explain cognitive symptoms\n  - History of stroke or TIA within the past 12 months\n  - Presence of more than 4 microhemorrhages on screening MRI\n  - Use of anticoagulants (e.g., warfarin, rivaroxaban) at time of enrollment"
+  },
+  {
+    "id": "NCT04591834",
+    "title": "CRISPR-Cas9 Gene Editing Therapy for Sickle Cell Disease (CLIMB-121)",
+    "status": "RECRUITING",
+    "condition": "Sickle Cell Disease",
+    "location": "San Francisco, California, United States",
+    "eligibility": "Inclusion Criteria:\n  - Confirmed diagnosis of severe sickle cell disease (HbSS or HbSβ0-thalassemia genotype)\n  - Age ≥ 12 years\n  - ≥ 2 severe vaso-occlusive crises requiring hospitalization in the past 24 months\n  - Adequate organ function (hepatic, renal, pulmonary)\n  - Willing and able to use highly effective contraception\n\nExclusion Criteria:\n  - Prior allogeneic stem cell or bone marrow transplant\n  - Active hepatitis B or C infection\n  - Active malignancy within 5 years (except non-melanoma skin cancer)\n  - Contraindication to the mobilization or conditioning regimen used in this study"
+  },
+  {
+    "id": "NCT05361382",
+    "title": "Nivolumab Plus Ipilimumab in Metastatic Colorectal Cancer With High Microsatellite Instability",
+    "status": "NOT_YET_RECRUITING",
+    "condition": "Colorectal Cancer",
+    "location": "New York, New York, United States",
+    "eligibility": "Inclusion Criteria:\n  - Histologically confirmed metastatic colorectal adenocarcinoma\n  - High microsatellite instability (MSI-H) or mismatch repair deficient (dMMR) tumor status\n  - ECOG Performance Status 0–2\n  - At least one prior line of systemic therapy for metastatic disease\n  - Measurable disease per RECIST v1.1\n\nExclusion Criteria:\n  - Known BRAF V600E mutation with prior BRAF-targeted therapy\n  - Active brain metastases (stable treated lesions are permitted)\n  - Prior treatment with checkpoint inhibitors (PD-1, PD-L1, CTLA-4 blockade)\n  - Systemic corticosteroid use > 10 mg prednisone equivalent per day\n  - Uncontrolled or significant cardiovascular disease"
+  }
+]
