@@ -1,4 +1,8 @@
+<div align = "center">
+
 # 🩺 Clinical Trial Matcher
+
+</div>
 
 An end-to-end, AI-powered healthcare application designed to parse unstructured clinical trial eligibility criteria, match patient profiles against active clinical trials, and visualize match breakdowns with clinical precision.
 
