@@ -1,6 +1,8 @@
 <div align = "center">
 
-# 🩺 Clinical Trial Matcher
+<img width="100" height="100" alt="clinical" src="https://github.com/user-attachments/assets/08395e96-3bc2-4b04-a6c0-c42f42c27367" />
+
+# Clinical Trial Matcher
 
 </div>
 
