@@ -28,7 +28,7 @@ An end-to-end, AI-powered healthcare application designed to parse unstructured 
 
 ---
 
-## 🏥 Overview
+## Overview
 
 Finding relevant clinical trials for patients with complex medical conditions is traditionally time-consuming and prone to human oversight. Trial eligibility descriptions are often published as long, unstructured free text containing intricate inclusion/exclusion logic.
 
@@ -40,7 +40,7 @@ Finding relevant clinical trials for patients with complex medical conditions is
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
