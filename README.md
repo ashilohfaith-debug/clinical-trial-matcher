@@ -10,7 +10,7 @@ An end-to-end, AI-powered healthcare application designed to parse unstructured 
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [System Architecture](#-system-architecture)
@@ -76,7 +76,7 @@ flowchart TD
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Live Trial Integration**: Queries official ClinicalTrials.gov REST v2 endpoints with query filters (`condition`, `location`, `status`).
 - **Hybrid Parser**: Uses Google Gemini 2.5 Flash to convert raw, unstructured clinical text into structured JSON logic, with an automatic deterministic fallback parser if API keys are missing.
@@ -86,7 +86,7 @@ flowchart TD
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 clinical-trial-matcher/
@@ -116,7 +116,7 @@ clinical-trial-matcher/
 
 ---
 
-## 📜 Shared Data Contracts
+## Shared Data Contracts
 
 All three layers communicate through strict, agreed-upon JSON contracts.
 
@@ -171,7 +171,7 @@ All three layers communicate through strict, agreed-upon JSON contracts.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -259,7 +259,7 @@ curl "http://localhost:8000/trials?condition=breast%20cancer&status=RECRUITING&p
 
 ---
 
-## 🧪 Testing & Verification
+## Testing & Verification
 
 The codebase comes with automated checks for all layers:
 
@@ -279,6 +279,6 @@ The codebase comes with automated checks for all layers:
 
 ---
 
-## ⚠️ Clinical Safety & Disclaimer
+## Clinical Safety & Disclaimer
 
 > **IMPORTANT**: Clinical Trial Matcher is designed strictly for **informational, research, and clinical decision support purposes**. Match scores and criteria evaluations produced by this system do **NOT** constitute formal medical advice or a final eligibility determination. Final patient enrollment decisions must always be conducted by a qualified healthcare professional and trial principal investigator.
